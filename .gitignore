@@ -20,3 +20,6 @@ dist/
 
 # OS junk
 .DS_Store
+
+.dev.vars*
+.cloudflare/
